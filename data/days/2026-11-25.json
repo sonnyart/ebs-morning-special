@@ -1,0 +1,86 @@
+{
+ "date": "2026.11.25. Wed.",
+ "title_en": "What Can Our Genes Reveal About Chronic Pain?",
+ "author": "Emily Baumgaertner Nunn",
+ "copyright": "c.2026 The New York Times Company",
+ "source_url": "https://home.ebs.co.kr/morning/board/6/502387/view/30000368385?hmpMnuId=101",
+ "sentences": [
+  {
+   "en": "Nearly everyone knows someone living with chronic pain.",
+   "kr": "만성 통증을 겪고 있는 사람이라면, 누구나 한 명쯤은 주변에 두고 살죠."
+  },
+  {
+   "en": "Yet this condition remains notoriously difficult to measure, explain or treat.",
+   "kr": "그런데 이 병은 측정하기도, 설명하기도, 치료하기도 정말 까다롭기로 악명이 높아요."
+  },
+  {
+   "en": "It can follow an acute injury or arrive unprompted, often evading medical scans and leaving patients without the visible evidence that might convince others their pain is real.",
+   "kr": "급성 부상 뒤에 따라올 수도 있고, 아무 계기 없이 갑자기 찾아오기도 해요. 게다가 영상 검사로도 잘 잡히지 않아서, 환자들은 자기 통증이 진짜라는 걸 다른 사람에게 보여줄 만한 '눈에 보이는 증거'를 갖지 못한 채로 남는 경우가 많고요."
+  },
+  {
+   "en": "And doctors still struggle to understand why pain lingers indefinitely in some bodies and dissipates in others.",
+   "kr": "의사들도 아직 답을 못 찾고 있어요. 왜 어떤 사람 몸에서는 통증이 끝없이 이어지는데, 또 어떤 사람 몸에서는 스르르 사라지는지를요."
+  },
+  {
+   "en": "But a new study, published Thursday in the journal Nature Neuroscience, suggests that some answers could be on the horizon.",
+   "kr": "그런데 목요일 국제학술지 '네이처 뉴로사이언스'에 실린 새 연구를 보면, 머지않아 답이 나올지도 모를 일이에요."
+  },
+  {
+   "en": "The analysis — the largest of its kind to date — pooled genetic and health records from more than 1.2 million people across three large biobanks with the aim of mapping the condition's genetic architecture.",
+   "kr": "이번 분석은 지금까지 이런 종류의 연구 가운데 가장 큰 규모였는데요, 세 곳의 대형 바이오뱅크에서 120만 명이 넘는 사람들의 유전 정보와 건강 기록을 한데 모아서, 만성 통증의 유전적 설계도를 그려보려고 한 거예요."
+  },
+  {
+   "en": "The sheer size of the dataset in the new study allowed scientists to identify 343 different locations on the human genome that were tied to chronic pain, about a quarter of which had not been identified before.",
+   "kr": "데이터가 워낙 방대했던 덕분에, 과학자들은 인간 게놈 위에서 만성 통증과 연결된 자리 343곳을 찾아낼 수 있었어요. 그중 4분의 1 정도는 이번에 처음 밝혀진 곳이었고요."
+  },
+  {
+   "en": "It also helped them map how the affected genes play out in the body, looking at the biology of chronic pain in more detail.",
+   "kr": "덕분에 그 유전자들이 몸속에서 실제로 어떻게 작동하는지도 지도처럼 그려볼 수 있었고, 만성 통증의 생물학을 훨씬 더 자세히 들여다보게 됐어요."
+  },
+  {
+   "en": "Kranzler and his colleagues also found that the affected genes were overwhelmingly associated with brain tissue and nerve communication, rather than tissues where people typically experience the pain, such as joint cartilage or muscles.",
+   "kr": "크란즐러와 동료들은 또 흥미로운 사실을 하나 발견했어요. 문제의 유전자들이 관절 연골이나 근육처럼 우리가 실제로 통증을 느끼는 부위보다는, 놀랍게도 뇌 조직과 신경 신호 전달 쪽에 압도적으로 많이 연결돼 있었다는 거예요."
+  },
+  {
+   "en": "(They also uncovered variants tied to C-reactive protein, a chemical released into the bloodstream during systemic inflammation that tends to be elevated in people suffering from pain.)",
+   "kr": "(몸 전체에 염증이 생겼을 때 혈류로 나오는 화학 물질인 C-반응성 단백질과 연관된 변이들도 찾아냈는데, 이 물질은 통증으로 고생하는 사람에게 수치가 높게 나오는 편이에요.)"
+  },
+  {
+   "en": "The finding should reinforce the medical field's understanding that chronic pain is not merely a version of acute pain that lingers in tissues after a back or neck injury.",
+   "kr": "이번 발견은 의료계가 품고 있던 생각을 한 번 더 단단하게 해줄 거예요. 만성 통증은 허리나 목을 다친 뒤 조직에 남아서 오래가는 '급성 통증의 연장'이 아니라는 거죠."
+  },
+  {
+   "en": "Instead, it is a distinct disorder of the central nervous system, in which the brain's processing systems become hypersensitive or out of sync.",
+   "kr": "그게 아니라, 중추신경계가 겪는 별개의 질환이라서 뇌의 정보 처리 시스템이 지나치게 예민해지거나 서로 어긋나 버리는 상태라는 설명이에요."
+  },
+  {
+   "en": "And there was another unexpected lesson in the new data :",
+   "kr": "새 데이터에는 뜻밖의 이야기가 하나 더 있었는데요."
+  },
+  {
+   "en": "Between 81% and 93% of the genetic variants associated with chronic pain were drawn from the same pool of variants that influence mental health conditions such as depression, post-traumatic stress disorder, insomnia and substance use disorders.",
+   "kr": "만성 통증과 연관된 유전 변이 가운데 81%에서 93%가, 우울증이나 외상 후 스트레스 장애, 불면증, 물질 사용 장애 같은 정신 건강 문제에 영향을 주는 변이들과 똑같은 풀에서 나왔다는 거예요."
+  },
+  {
+   "en": "This suggests that not only can physical suffering drive people into psychological despair, but the same underlying genetic vulnerabilities may increase a person's risk for both.",
+   "kr": "이 말은 몸이 아프면 마음도 깊은 절망으로 몰릴 수 있다는 것뿐 아니라, 같은 근본적인 유전적 약점이 두 문제 모두의 위험을 함께 높여줄 수 있다는 뜻이에요."
+  },
+  {
+   "en": "Still, scientists are hopeful that this line of research could eventually point toward practical applications and even prevention tactics, particularly in cases wherein acute, short-term injury threatens to lead to long-term, disabling pain.",
+   "kr": "그래도 과학자들은 이 연구가 언젠가는 실제 활용법, 나아가 예방책까지 이어질 수 있다고 기대해요. 특히 짧은 급성 부상이 오래도록 일상을 망치는 통증으로 번질 위험이 있을 때 말이죠."
+  },
+  {
+   "en": "If genetics could help doctors identify which patients are at highest risk for their pain turning chronic, they could act early, prescribing specialized physical therapy or psychological support before pain-related pathways are locked into the brain.",
+   "kr": "유전 정보로 어떤 환자의 통증이 만성으로 굳어질 위험이 가장 큰지 미리 알아낼 수 있다면, 의사들이 훨씬 일찍 손을 쓸 수 있겠죠. 통증 관련 경로가 뇌에 자리 잡아 버리기 전에, 맞춤형 물리치료나 심리 지원을 처방하는 거예요."
+  },
+  {
+   "en": "“If you have surgery, that's going to be painful — it just is,” Kranzler said.",
+   "kr": "크란즐러는 이렇게 말했어요. “수술을 하면 아픈 건 어쩔 수 없어요. 그냥 원래 그런 거예요.”"
+  },
+  {
+   "en": "“But not everyone has the same risk of it becoming chronic pain.”",
+   "kr": "“그렇다고 그 통증이 만성으로 넘어갈 위험이 모두 똑같은 건 아니거든요.”"
+  }
+ ],
+ "slug": "2026-11-25"
+}
