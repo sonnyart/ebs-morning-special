@@ -1,97 +1,77 @@
 {
-  "date": "2026.11.27. Fri.",
-  "title_en": "Americans Hunt for Holiday Deals That Stay in Their Own Closet",
-  "author": "",
+  "date": "2026.11.30. Mon.",
+  "title_en": "It’s Getting Harder for Young Adults to Deal With Uncertainty",
+  "author": "Christina Caron",
   "copyright": "c.2026 The New York Times Company",
-  "source_url": "https://home.ebs.co.kr/morning/board/6/502387/view/30000368555?hmpMnuId=101",
+  "source_url": "https://home.ebs.co.kr/morning/board/6/502387/view/30000368677?hmpMnuId=101",
   "sentences": [
     {
-      "en": "Americans are expected to take advantage of steep Black Friday discounts to buy everyday household items as higher costs have eroded their discretionary budgets.",
-      "kr": "요즘 미국 사람들은 물가가 오르면서 여윳돈이 쪼그라든 탓에, 블랙 프라이데이의 파격 할인을 활용해 생활용품을 사들이려고 하고 있어요."
+      "en": "And a new meta-analysis published Wednesday in JAMA Psychiatry suggests that young adults are having an especially tough time coping with uncertainty than in decades past.",
+      "kr": "지난 수요일 JAMA 사이카이아트리에 실린 한 메타 분석 논문을 보면, 요즘 젊은 사람들이 예전 세대보다 불확실한 상황을 견디는 걸 유난히 힘들어한다는 게 드러나요."
     },
     {
-      "en": "Shoppers will still buy gifts.",
-      "kr": "물론 선물도 살 거예요."
+      "en": "The study found that people reported feeling more intolerant of uncertainty over time, meaning that they had difficulty enduring unpredictable or ambiguous situations.",
+      "kr": "이 연구에서는 사람들이 시간이 지날수록 불확실한 걸 더 못 견디게 됐다고 보고했는데요, 그러니까 예측이 안 되거나 애매한 상황을 버티기 힘들어했다는 거죠."
     },
     {
-      "en": "But, according to a report from Adobe Research, they’ll also stock up on basics, such as self-care products, pet supplies, baby essentials and cleaning goods.",
-      "kr": "그런데 어도비 리서치 보고서를 보면, 사람들은 셀프케어 제품이나 반려동물 용품, 아기 필수품, 청소용품 같은 생활 기본템도 넉넉히 쌓아둘 거라고 해요."
+      "en": "The steepest increase occurred from 2012 onward, starting right around the time that smartphones became ubiquitous, allowing for continuous consumption of information during uncertain times.",
+      "kr": "가장 급격하게 늘어난 시점은 2012년 이후였어요. 딱 스마트폰이 어디에나 퍼지기 시작한 때랑 맞물리는데, 그때부터는 불확실한 순간에도 정보를 끊임없이 받아들일 수 있게 됐잖아요."
     },
     {
-      "en": "“Consumers, especially the value-seeking ones, have become very savvy and know that these promotional windows are great times to get even better deals than they may find throughout the rest of the year,” said Brian McCarthy, a principal of retail strategy at Deloitte, an advisory firm.",
-      "kr": "자문회사 딜로이트에서 리테일 전략 책임자를 맡고 있는 브라이언 매카시는 \"특히 가성비를 따지는 소비자들은 워낙 눈치가 빨라서, 이런 할인 기간이야말로 1년 중 어느 때보다 좋은 조건으로 살 수 있는 절호의 기회라는 걸 잘 알고 있어요\"라고 말했어요."
+      "en": "Researchers say increased distress about the unknown may help explain the rise in anxiety among this age group.",
+      "kr": "연구진은 모르는 것에 대한 불안감이 커진 게 이 연령대에서 불안 증세가 늘어난 이유를 설명해주는 단서가 될 수 있다고 봐요."
     },
     {
-      "en": "It is the latest sign of how people are finding ways to cope with stubbornly high inflation, which has been accelerating for months as the war with Iran continues to push up prices.",
-      "kr": "이건 좀처럼 잡히지 않는 인플레이션에 사람들이 나름대로 대응하는 방식을 보여주는 최근의 신호예요. 이란과의 전쟁이 계속 물가를 끌어올리면서 인플레이션은 몇 달째 가속되고 있거든요."
+      "en": "Previous research has shown that intolerance of uncertainty is linked to a variety of anxiety disorders.",
+      "kr": "앞선 연구들을 보면, 불확실성을 못 견디는 성향은 여러 가지 불안 장애와 이어진다고 해요."
     },
     {
-      "en": "Holiday retail sales in the United States are expected to rise 4.5% from last year, according to Visa Business and Economics Insights.",
-      "kr": "비자 비즈니스·이코노믹스 인사이트에 따르면, 미국의 연말 소매 매출은 지난해보다 4.5% 늘어날 전망이에요."
+      "en": "It fuels “worry cycles” that make not knowing feel like a threat, said Katherine M. Keyes, a professor of epidemiology at the Columbia University Mailman School of Public Health and an author of the study.",
+      "kr": "이 성향은 ‘걱정의 악순환’에 기름을 붓는데, 그러면 모르는 상태가 마치 위협처럼 느껴지게 된다고 해요. 컬럼비아대 메일먼 공중보건대학원에서 역학을 가르치고 이번 연구를 함께 한 캐서린 M. 키스 교수의 이야기예요."
     },
     {
-      "en": "Adjusted for inflation, however, the growth in holiday sales is expected to be only 1.1%.",
-      "kr": "그런데 물가 상승률을 감안해 조정하면, 실제 매출 성장은 1.1%에 그칠 거라고 하네요."
+      "en": "She hypothesized that the greater levels of intolerance of uncertainty could be contributing to the increase in anxiety disorders among young people, especially in the current climate, where people are facing “increasing political polarization, economic uncertainty, political uncertainty and the rise of information technology.”",
+      "kr": "키스 교수는 불확실성을 견디지 못하는 정도가 커진 게 젊은 사람들의 불안 장애 증가에 한몫하고 있을 거라고 추측했어요. 특히 지금처럼 ‘정치적 양극화, 경제적 불확실성, 정치적 불확실성, 그리고 정보 기술의 부상’이 겹치는 분위기에서는 더 그렇겠죠."
     },
     {
-      "en": "“It’s a good number, but I think it masks some of the underlying trends,” said Michael Brown, the principal U.S. economist at Visa.",
-      "kr": "비자의 마이클 브라운 미국 수석 이코노미스트는 \"숫자만 보면 좋아 보이지만, 이게 이면의 여러 흐름을 가리고 있는 것 같아요\"라고 짚었어요."
+      "en": "Jean Twenge, a professor of psychology at San Diego State University and the author of “10 Rules for Raising Kids in a High-Tech World,” suggested that the increasing discomfort with uncertainty might stem from declines in rituals of teenage independence, like getting a driver’s license, having a paid job or going out with friends.",
+      "kr": "샌디에이고 주립대에서 심리학을 가르치고 『하이테크 세상에서 아이 키우는 10가지 규칙』을 쓴 진 트웬지 교수는, 불확실함이 점점 불편해진 데에는 운전면허를 따거나 돈을 받고 일하거나 친구들과 나가 노는 것 같은, 십 대 특유의 독립 의식이 줄어든 게 한 원인일 수 있다고 봤어요."
     },
     {
-      "en": "The cost of living is higher and Americans are paying more for groceries and gas.",
-      "kr": "생활비가 올라서 미국인들은 장보기와 기름값에 더 많은 돈을 쓰고 있고요."
+      "en": "In addition, if social media and smartphones lure kids into staying home rather than going out with friends, in-person interaction and independence can seem even scarier.",
+      "kr": "게다가 SNS와 스마트폰이 아이들을 친구들과 나가기보다 집에 머물게 만든다면, 직접 얼굴을 마주하고 어울리는 일이나 혼자서 해내는 일이 더 무섭게 느껴질 수밖에 없겠죠."
     },
     {
-      "en": "Annual inflation rose to 3.7% in September.",
-      "kr": "9월 소비자물가 상승률은 3.7%까지 치솟았어요."
+      "en": "“Constant internet access also means that questions can always be answered right away,” she said.",
+      "kr": "‘인터넷에 늘 접속해 있으면 궁금한 건 언제든 바로 답을 얻을 수 있다는 뜻이기도 해요’라고 그녀는 말했어요."
     },
     {
-      "en": "Consumer spending has remained resilient over the past year, and retailers across the United States have worked to lower and stabilize prices to keep shoppers coming back.",
-      "kr": "지난 한 해 동안 소비 지출은 꾸준히 버텨줬고, 미국 전역의 유통업체들은 손님 발길을 붙잡으려고 가격을 낮추고 안정시키는 데 힘을 쏟았어요."
+      "en": "“Gen Z and Gen Alpha have never known the world of uncertainty previous generations lived with when they might have to just guess, or just show up and hope it works out.”",
+      "kr": "‘Z세대와 알파세대는 이전 세대가 살아온 불확실한 세상을 한 번도 겪어보지 못했어요. 예전에는 그저 짐작해보거나, 일단 가서 잘 풀리기만 바라볼 수밖에 없을 때도 있었거든요.’"
     },
     {
-      "en": "But in September, U.S. retail sales rose just 0.8%, down from a 1.3% jump the previous month.",
-      "kr": "그런데 9월 미국 소매 매출은 0.8% 오르는 데 그쳤어요. 한 달 전에는 1.3%나 뛰었는데 말이죠."
+      "en": "When treating anxiety, mental health providers often focus on helping their patients tolerate uncertainty, said Bufka, who sometimes suggests that her clients put their worries into an imaginary box and check in on them once a day.",
+      "kr": "정신 건강 전문가들은 불안을 치료할 때 환자가 불확실함을 견뎌내도록 돕는 데 자주 초점을 맞춘다고 해요. 부프카 씨는 내담자들에게 걱정거리를 상상 속 상자에 담아두고 하루에 한 번씩만 들여다보라고 권하기도 한대요."
     },
     {
-      "en": "That’s why top executives at Walmart, Costco and Target have stressed that it’s crucial to provide shoppers with value in this economic environment.",
-      "kr": "그래서 월마트와 코스트코, 타깃의 수뇌부들은 이런 경제 상황에서는 소비자한테 '돈값 하는' 가치를 주는 게 정말 중요하다고 강조하는 거예요."
+      "en": "Kalya Castillo, a clinical psychologist in New York City, said she sometimes asked clients to write down affirming statements like “I have been here before, I have experience in managing uncertainty” on their phones or on the fridge.",
+      "kr": "뉴욕에서 일하는 임상심리사 칼리야 카스티요 씨는 내담자들에게 ‘나는 이런 상황을 겪어봤고, 불확실함을 다뤄본 경험이 있어’ 같은 다짐의 말을 휴대폰이나 냉장고에 적어두라고 할 때가 있다고 해요."
     },
     {
-      "en": "“We’re investing heavily in price because customers need us to and because we believe it drives market share gains over time,” John Furner, the CEO of Walmart, said on a conference call with analysts and investors in August.",
-      "kr": "월마트의 존 퍼너 최고경영자는 지난 8월 분석가와 투자자들이 참여한 컨퍼런스콜에서 \"고객들이 원하기도 하고, 장기적으로 시장 점유율을 끌어올리는 힘이 된다고 믿기 때문에 가격에 과감히 투자하고 있어요\"라고 설명했어요."
+      "en": "Then they can revisit those messages if they are feeling distressed.",
+      "kr": "그러면 마음이 힘들 때 그 문구를 다시 꺼내볼 수 있거든요."
     },
     {
-      "en": "Consumers are expected to be more aggressive when comparison shopping.",
-      "kr": "소비자들은 가격 비교에 한층 더 적극적으로 나설 거로 보여요."
+      "en": "She also helps them tolerate uncertainty by practicing radical acceptance, a concept that calls for accepting reality without fighting or avoiding it, with the faith that you’ll be able to adapt and move forward.",
+      "kr": "그녀는 ‘근본적 수용’을 연습하게 해서 불확실함을 견디도록 돕기도 해요. 현실과 맞서거나 피하지 않고 있는 그대로 받아들이자는 개념인데, 결국 적응해서 앞으로 나아갈 수 있다는 믿음을 가지는 거죠."
     },
     {
-      "en": "They’re looking for deals, redeeming rewards points and buying more private labels.",
-      "kr": "할인 상품을 찾아다니고, 적립 포인트를 상품으로 바꿔 쓰고, 유통업체 자체 브랜드(PB) 제품을 더 많이 사는 식이죠."
+      "en": "“Accepting reality does not have to mean we have to like it or agree with it,” Castillo said.",
+      "kr": "‘현실을 받아들인다고 해서 그게 마음에 들어야 한다거나 동의해야 한다는 뜻은 아니에요’라고 카스티요 씨는 말했어요."
     },
     {
-      "en": "About one-third of consumers who earn less than $100,000 a year said they would trade down to cheaper brands or stores this holiday season, according to Visa.",
-      "kr": "비자 조사에 따르면 연소득 10만 달러가 안 되는 소비자 가운데 약 3분의 1이 이번 연말에는 더 저렴한 브랜드나 매장으로 옮겨갈 거라고 답했어요."
-    },
-    {
-      "en": "Shoppers have more tools now to find the lowest price, with artificial intelligence able to parse several websites simultaneously, make purchase recommendations and ease checkout.",
-      "kr": "이제는 최저가를 찾는 도구도 훨씬 많아졌어요. 인공지능이 여러 사이트를 동시에 훑어보고, 뭘 살지 추천까지 해주고, 결제도 편하게 해주니까요."
-    },
-    {
-      "en": "To pay for gifts, about one-third of American households are taking steps to cut costs elsewhere, according to the National Retail Federation.",
-      "kr": "미국 전국소매연맹에 따르면, 선물 살 돈을 마련하려고 미국 가구 3분의 1 정도가 다른 쪽 지출을 줄이는 방법을 쓰고 있어요."
-    },
-    {
-      "en": "Even double-digit percentages of households with incomes of about $150,000 plan to cut back on spending on themselves, open more credit cards or use “buy now, pay later” services to ensure they get their holiday shopping done, the group said.",
-      "kr": "이 단체는 연소득 15만 달러 정도 되는 가구 중에서도 두 자리 수 비율이 자기 자신에 대한 소비를 줄이거나, 신용카드를 더 만들거나, '선구매 후결제' 서비스를 써서라도 연말 쇼핑을 끝내겠다고 계획하고 있다고 전했어요."
-    },
-    {
-      "en": "“Once you’ve finished paying off your utility bills and you can’t shave off any more money on your grocery bill, then you are going to go into the store to look for deep discounts,” said Priya Raghubir, a professor of marketing at New York University.",
-      "kr": "뉴욕대에서 마케팅을 가르치는 프리야 라구비르 교수는 \"공과금을 다 내고 나서 장보기 비용에서 더 줄일 게 없어지면, 그때는 가게에 들어가 파격 할인을 찾게 돼요\"라고 했어요."
-    },
-    {
-      "en": "“At that stage, just stock up.”",
-      "kr": "\"그렇게 되면 그냥 넉넉히 사두는 수밖에 없죠.\""
+      "en": "“It means we are choosing to preserve our energy for factors within our control.”",
+      "kr": "‘내가 통제할 수 있는 것들에 힘을 아껴 쓰기로 선택한다는 뜻이죠.’"
     }
   ]
 }
