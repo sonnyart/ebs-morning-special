@@ -1,109 +1,77 @@
 {
-  "date": "2026.12.18. Fri.",
-  "title_en": "The World's Largest Wildlife Crossing Is Opening Near Los Angeles",
-  "author": "Livia Albeck-Ripka",
+  "date": "2026.12.21. Mon.",
+  "title_en": "AI Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.",
+  "author": "Aimee Ortiz",
   "copyright": "c.2026 The New York Times Company",
-  "source_url": "https://home.ebs.co.kr/morning/board/6/502387/view/30000370125?hmpMnuId=101",
+  "source_url": "https://home.ebs.co.kr/morning/board/6/502387/view/30000370267?hmpMnuId=101",
   "sentences": [
     {
-      "en": "A mountain lion trying to cross Highway 101 near Los Angeles has historically faced as many as 200 vehicles a minute speeding across eight lanes of traffic, along with their deafening engines and exhaust.",
-      "kr": "로스앤젤레스 근처에서 101번 고속도로를 건너려는 퓨마는 지금까지 분당 최대 200대의 차량이 8개 차선을 질주하는 걸 마주해야 했어요. 귀를 먹먹하게 하는 엔진 소리와 배기가스까지요."
+      "en": "It has always been hard to find a good apartment in New York City.",
+      "kr": "뉴욕시에서 괜찮은 아파트를 찾는 건 늘 쉽지 않은 일이었어요."
     },
     {
-      "en": "Few dared venture across.",
-      "kr": "감히 건너간 녀석은 거의 없었죠."
+      "en": "The rents are high, space is limited and listings aren't always up to date.",
+      "kr": "집값은 비싸고 공간은 좁은 데다, 매물 정보가 늘 최신은 아니잖아요."
     },
     {
-      "en": "For those that did, the journey was often fatal.",
-      "kr": "건너간 녀석들도 대개는 목숨을 잃었어요."
+      "en": "The advent of artificial intelligence further complicated the search for a home, as digitally altered photos gave rise to what is known as \"housefishing\" — the deliberate practice of misrepresenting a space with AI-edited images.",
+      "kr": "인공지능의 등장은 집 찾는 일을 더 복잡하게 만들었어요. 디지털로 조작된 사진이 이른바 '하우스피싱'을 낳으면서요 — AI로 편집한 이미지로 공간을 일부러 실제와 다르게 보여주는 행태 말이에요."
     },
     {
-      "en": "The majority, however, remained trapped in a roughly 250-square-mile area of the Santa Monica Mountains sandwiched between highways and the Pacific Ocean — cut off from additional habitat and potential mates.",
-      "kr": "하지만 대다수는 고속도로와 태평양 사이에 끼인 샌타모니카 산맥의 약 250제곱마일 지역에 갇혀 살았어요. 더 넓은 서식지와 짝을 찾을 기회에서 단절된 채로요."
+      "en": "Now the city wants to change that.",
+      "kr": "이제 뉴욕시가 이걸 바꾸려고 해요."
     },
     {
-      "en": "Now that slice of land has been reconnected with the rest of California via a nearly 13-acre crossing that passes over the highway.",
-      "kr": "이제 그 땅은 고속도로 위를 지나는 약 13에이커(약 5.3헥타르) 규모의 생태 통로로 캘리포니아의 나머지 지역과 다시 이어졌어요."
+      "en": "In a news release Wednesday, the Mamdani administration announced a proposed rule that would require landlords, brokers and property managers to disclose when digitally altered photos or videos are used in apartment listings and also require them to make the original, unaltered images available to potential renters or buyers.",
+      "kr": "만다니 행정부는 수요일 보도자료에서, 집주인과 중개인, 부동산 관리자가 아파트 매물에 디지털로 조작된 사진이나 영상을 쓸 때 이를 밝히도록 하고, 조작하지 않은 원본 이미지도 임대인이나 구매 희망자에게 제공하도록 하는 규칙 초안을 발표했어요."
     },
     {
-      "en": "The pathway was designed to be used by mountain lions, coyotes, badgers, deer, lizards, butterflies and other wildlife.",
-      "kr": "이 길은 퓨마, 코요테, 오소리, 사슴, 도마뱀, 나비 같은 야생동물이 이용하도록 설계됐죠."
+      "en": "The rule, which was first floated in the administration's Rental Ripoff Report in July, would make New York City the first municipality in the country to establish this type of consumer protection, according to the release.",
+      "kr": "이 규칙은 지난 7월 행정부의 '임대료 바가지 보고서'에서 처음 제시됐는데, 보도자료에 따르면 채택되면 뉴욕시가 미국에서 이런 소비자 보호 제도를 처음으로 마련하는 지자체가 돼요."
     },
     {
-      "en": "The structure, known as the Wallis Annenberg Wildlife Crossing, is the largest of its kind in the world.",
-      "kr": "월리스 애넨버그 생태 통로라 불리는 이 구조물은 세계에서 가장 큰 규모예요."
+      "en": "If the rule is adopted, the Department of Consumer and Worker Protection would work with listings companies and online real estate platforms to enforce it.",
+      "kr": "규칙이 채택되면 소비자·노동자보호국이 매물 정보 업체나 온라인 부동산 플랫폼과 함께 이를 집행하게 되죠."
     },
     {
-      "en": "The official opening is scheduled for Wednesday afternoon, weather permitting.",
-      "kr": "공식 개통은 날씨가 허락한다면 수요일 오후로 예정돼 있어요."
+      "en": "While \"virtual staging,\" which uses software like Photoshop, has long existed to help consumers see what they can do with a space, experts said, that is a far cry from AI software that adds nonexistent features like fireplaces and extra windows where there are none.",
+      "kr": "포토샵 같은 소프트웨어로 공간을 어떻게 꾸밀 수 있는지 보여주는 '가상 스테이징'은 오래전부터 있었지만, 전문가들은 벽난로나 없는 창문을 마치 있는 것처럼 덧붙이는 AI 소프트웨어와는 차원이 다르다고 말해요."
     },
     {
-      "en": "The project, which cost $114 million and took more than four years to build, brought together a team of ecologists, engineers, architects and other experts.",
-      "kr": "1억 1,400만 달러를 들여 4년 넘게 공사한 이 사업에는 생태학자와 엔지니어, 건축가 등 전문가 팀이 모였어요."
+      "en": "\"It's becoming such a rampant problem, and we see it almost on a daily basis with our clients, and they don't like it,\" said Matthew Bizzarro, a broker and the CEO of the Bizzarro Agency.",
+      "kr": "부동산 중개인 겸 비자로 에이전시 대표인 매슈 비자로는 \"이게 워낙 널리 퍼진 문제라 무슨 거의 매일같이 고객들한테서 이런 걸 보게 되고, 고객들도 싫어해요\"라고 말했어요."
     },
     {
-      "en": "The challenge was to provide an environment that is quiet and familiar enough to convince the region's wildlife that it was safe to traverse.",
-      "kr": "과제는 이 지역 야생동물이 안전하게 건널 수 있다고 믿을 만큼 조용하고 익숙한 환경을 만드는 거였죠."
+      "en": "Consumers want to work with brokers and agents who they can trust, he said, but when AI images misrepresent the spaces they're supposed to be showing, \"it's detrimental to our industry.\"",
+      "kr": "그는 소비자들이 믿을 수 있는 중개인과 에이전트와 일하고 싶어 하는데, AI 이미지가 보여줘야 할 공간을 실제와 다르게 표현하면 \"우리 업계에 해가 된다\"고 말했어요."
     },
     {
-      "en": "Enough soil to fill dozens of Olympic-sized swimming pools — much of which was first removed when the highway was built decades ago — was moved to the crossing.",
-      "kr": "올림픽 규격 수영장 수십 개를 채울 만큼의 흙이 통로로 옮겨졌는데, 그중 상당수는 수십 년 전 고속도로를 땄을 때 처음 파내진 흙이에요."
+      "en": "Zillow said in a statement that \"misrepresenting a property, through any means, undermines the trust renters and buyers place in the search process, and that's something we take seriously.\"",
+      "kr": "질로우는 성명에서 \"어떤 수단으로든 부동산을 실제와 다르게 표현하는 건 집을 찾는 과정에서 임대인과 구매자가 거는 신뢰를 무너뜨리는 일이고, 우리는 이걸 심각하게 받아들인다\"고 밝혔어요."
     },
     {
-      "en": "More than 50,000 native plants will be transplanted.",
-      "kr": "5만 그루 이상의 토종 식물이 옮겨 심어질 예정이고요."
+      "en": "The real estate giant urged consumers to report inaccurate or misleading listings through its website.",
+      "kr": "이 부동산 거물은 소비자들에게 자사 웹사이트를 통해 부정확하거나 오해를 부르는 매물을 신고해 달라고 당부했어요."
     },
     {
-      "en": "Sound and light experts helped design vegetated, specially pigmented walls to suppress the traffic's din and its bright lights.",
-      "kr": "소음과 조명 전문가들이 식물이 자라는 특수 색소 벽을 설계해 교통 소음과 밝은 불빛을 줄이는 데 일조했어요."
+      "en": "The proliferation of real estate listings showing only AI-altered photos has made some brokers see video as the only trusted representation of apartments.",
+      "kr": "AI로 조작된 사진만 올린 매물이 급증하면서, 일부 중개인들은 이제 영상만이 아파트를 믿을 수 있게 보여주는 유일한 방법이라고 생각하게 됐어요."
     },
     {
-      "en": "\"People said we were crazy,\" said Beth Pratt, the National Wildlife Federation's regional executive director for California and one of the project's leaders.",
-      "kr": "이 사업의 주도자 중 한 명이자 미국 야생생물연맹 캘리포니아 지역 전무이사인 베스 프랫은 \"사람들은 우리가 미쳤다고 했어요\"라고 말했어요."
+      "en": "Ravi Kantha, an agent with Serhant, said his high-end clients ask him for property videos or video tours only.",
+      "kr": "세르한트의 에이전트인 라비 칸다는 고가 주택 고객들이 매물 영상이나 영상 투어만 요청한다고 말했어요."
     },
     {
-      "en": "But, she added, \"we have to stop thinking small for wildlife — the stakes are too high.\"",
-      "kr": "하지만 그녀는 \"야생동물을 위해 소규모로만 생각하는 걸 멈춰야 해요. 걸린 게 너무 크니까요\"라고 덧붙였어요."
+      "en": "He said he imagines it could become the norm within the industry.",
+      "kr": "그는 업계에서 이게 일반화될 수도 있다고 내다봤어요."
     },
     {
-      "en": "The passage, experts say, has also set a precedent for creating solutions to large-scale biodiversity challenges, even in the most developed and urban of settings.",
-      "kr": "전문가들은 이 통로가 가장 개발되고 도시화된 곳에서도 대규모 생물다양성 문제의 해법을 만들 수 있다는 선례를 남겼다고 말해요."
+      "en": "\"Buyers have no patience for AI slop,\" he added.",
+      "kr": "그는 \"구매자들은 AI로 만든 잡동사니엔 인내심이 없어요\"라고 덧붙였어요."
     },
     {
-      "en": "Kylie Soanes, a global expert in road ecology who is based at the University of Melbourne and was not involved in the project, described it as \"enormously significant.\"",
-      "kr": "멜버른대학교에 기반을 둔 도로 생태학의 세계적 전문가이자 이 사업에 참여하지 않은 카일리 소언스는 이 통로를 \"엄청나게 중요한 일\"이라고 평가했어요."
-    },
-    {
-      "en": "\"The sheer scale of it is mind-blowing,\" Soanes wrote in an email.",
-      "kr": "\"그 규모 자체가 정신이 번쩍 들 정도예요\"라고 소언스는 이메일에서 썼어요."
-    },
-    {
-      "en": "A decade ago, she added, it would have been impossible to imagine that a project of this scale could receive enough political or public will to finance it.",
-      "kr": "그녀는 10년 전만 해도 이 정도 규모의 사업이 자금을 대기에 충분한 정치적·대중적 의지를 얻을 수 있을 거라고는 상상도 못 했을 거라고 덧붙였어요."
-    },
-    {
-      "en": "\"We're no longer writing cities and towns off as 'lost causes' for nature,\" she said.",
-      "kr": "그녀는 \"우리는 이제 도시와 마을을 자연에게 '가망 없는 곳'이라고 포기하지 않아요\"라고 말했어요."
-    },
-    {
-      "en": "Efforts to raise money for the crossing were galvanized by the fascination surrounding a mountain lion known as P-22, an elusive animal who was said to have crossed two major highways into Griffith Park in Los Angeles.",
-      "kr": "이 통로를 위한 모금 활동에 불을 지핀 건 P-22라는 퓨마에 쏠린 관심이었어요. 두 개의 주요 고속도로를 건너 로스앤젤레스 그리피스 공원에 들어온 것으로 알려진, 좀처럼 모습을 보이지 않던 녀석이었죠."
-    },
-    {
-      "en": "He became a local celebrity after he was photographed prowling beneath the Hollywood sign.",
-      "kr": "그는 할리우드 사인 아래를 어슬렁거리는 모습이 사진에 찍히면서 지역의 유명 인사가 됐어요."
-    },
-    {
-      "en": "Though the new crossing was first conceived for the lions, Sikich said it was designed to appeal to as many species as possible.",
-      "kr": "새 통로는 처음에 퓨마를 위해 구상됐지만, 시키치는 최대한 많은 종이 이용할 수 있도록 설계했다고 말했어요."
-    },
-    {
-      "en": "Researchers will monitor their movement with surveillance cameras, and in some cases, GPS collars.",
-      "kr": "연구진은 감시 카메라와, 일부는 GPS 목걸이로 이들의 이동을 추적할 예정이에요."
-    },
-    {
-      "en": "As the crossing has neared completion, various animals — oblivious to Wednesday's planned ribbon-cutting — have been seen either in person or via the cameras installed at the site.",
-      "kr": "통로 완공이 가까워지면서, 수요일 개통식은 아직 모르는 온갖 동물들이 직접 눈으로 또는 현장에 설치된 카메라를 통해 포착되고 있어요."
+      "en": "New Yorkers can weigh in on the proposal through Jan. 8, and the Department of Consumer and Worker Protection will review the public comments before adopting a final rule.",
+      "kr": "뉴요커들은 1월 8일까지 이 제안에 의견을 낼 수 있고, 소비자·노동자보호국은 공개 의견을 검토한 뒤 최종 규칙을 채택할 예정이에요."
     }
   ]
 }
